@@ -113,7 +113,7 @@
 		"@semantic-release/release-notes-generator": "^12.1.0",
 		"@vitest/ui": "^3.2.4",
 		"concurrently": "^9.0.1",
-		"esbuild": "^0.25.5",
+		"esbuild": "^0.28.1",
 		"perf_hooks": "^0.0.1",
 		"semantic-release": "^22.0.12",
 		"tsc-alias": "^1.8.10",
